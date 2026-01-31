@@ -1,0 +1,27 @@
+.banner {
+  background-color: #777;
+  color: white;
+  text-align: center;
+  padding: 40px 0;
+}
+
+.about {
+  background: white;
+  margin: 30px;
+  padding: 30px;
+  border-radius: 5px;
+}
+.link{
+  color: rgb(124, 203, 178);
+  text-align: center;
+  padding: 40px 0;
+}
+.about h2 {
+  color: rgb(22, 249, 72);
+}
+.banners {
+  background-color: rebeccapurple;
+  color: rgb(48, 245, 163);
+  text-align: center;
+  padding: 40px 0;
+}
